@@ -69,11 +69,11 @@
 
 <h2 align="center">✨ Selected projects</h2>
 
-- 🔊 [**DinamicScreenSound**](https://github.com/karatekah/DinamicScreenSound) — Windows 11 tray app that routes an app's audio to the output assigned to its display, with numbered display overlays, selected-window tracking, and optional fixed outputs per app. **C# · .NET 10 · Windows Core Audio.**
+- 🔊 [**SoundHitch**](https://github.com/karatekah/soundhitch) — Windows 11 tray app that routes an app's audio to the output assigned to its display, with numbered display overlays, selected-window tracking, and optional fixed outputs per app. **C# · .NET 10 · Windows Core Audio.**
 
-  [Install on Windows](https://github.com/karatekah/DinamicScreenSound#install-and-run-on-windows) · [Follow a specific window](https://github.com/karatekah/DinamicScreenSound#follow-a-specific-window) · [Set a fixed output for an app](https://github.com/karatekah/DinamicScreenSound#set-a-fixed-output-for-an-app)
+  [Download v1.0.0 for Windows x64](https://github.com/karatekah/soundhitch/releases/tag/v1.0.0) · [Setup guide](https://github.com/karatekah/soundhitch#install-and-run-on-windows) · [Follow a specific window](https://github.com/karatekah/soundhitch#follow-a-specific-window) · [Set a fixed output for an app](https://github.com/karatekah/soundhitch#set-a-fixed-output-for-an-app)
 
-  ![stars](https://img.shields.io/github/stars/karatekah/DinamicScreenSound?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/DinamicScreenSound?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/DinamicScreenSound?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/DinamicScreenSound/commits)
+  ![stars](https://img.shields.io/github/stars/karatekah/soundhitch?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/soundhitch?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/soundhitch?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/soundhitch/commits)
 
 - 💬 [**Karatty**](https://github.com/karatekah/karatty) — Experimental terminal chat with SSH-key identities, accepted 1:1 conversations, local E2EE and encrypted archives. **Go · Rust · PostgreSQL.**
 
@@ -81,9 +81,9 @@
 
   ![stars](https://img.shields.io/github/stars/karatekah/karatty?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/karatty?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/karatty?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/karatty/commits)
 
-- 🔀 [**Git Swapping**](https://github.com/karatekah/git-swapping) — Windows PowerShell CLI for assigning Git identities per repository and checking HTTPS push destinations offline. Alpha.4 adds guided setup for shared repositories and a read-only audit that recommends next steps across local working trees. **PowerShell · Git.**
+- 🔀 [**Git Swapping**](https://github.com/karatekah/git-swapping) — Windows PowerShell CLI for assigning Git identities per repository and checking HTTPS push destinations offline. Includes guided setup for shared repositories, identity checks before saving, and a read-only audit that suggests what to review. **PowerShell · Git.**
 
-  [Install from main](https://github.com/karatekah/git-swapping#quick-start) · [Alpha.4 release](https://github.com/karatekah/git-swapping/releases/tag/v0.1.0-alpha.4) · [Shared repository setup](https://github.com/karatekah/git-swapping#work-in-a-shared-repository) · [Audit command](https://github.com/karatekah/git-swapping#commands) · [EN](https://github.com/karatekah/git-swapping#readme) / [ES](https://github.com/karatekah/git-swapping/blob/main/docs/es/README.md) / [IT](https://github.com/karatekah/git-swapping/blob/main/docs/it/README.md)
+  [Install from main](https://github.com/karatekah/git-swapping#quick-start) · [Beta.1 release](https://github.com/karatekah/git-swapping/releases/tag/v0.1.0-beta.1) · [Shared repository setup](https://github.com/karatekah/git-swapping#work-in-a-shared-repository) · [Audit command](https://github.com/karatekah/git-swapping#commands) · [EN](https://github.com/karatekah/git-swapping#readme) / [ES](https://github.com/karatekah/git-swapping/blob/main/docs/es/README.md) / [IT](https://github.com/karatekah/git-swapping/blob/main/docs/it/README.md)
 
   ![stars](https://img.shields.io/github/stars/karatekah/git-swapping?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/git-swapping?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/git-swapping?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/git-swapping/commits)
 
