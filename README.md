@@ -17,6 +17,7 @@
 <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=flat&logoColor=white&logo=go" />
 <img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?style=flat&logoColor=white&logo=html5" />
 <img alt="Java" src="https://img.shields.io/badge/Java-007396?style=flat&logoColor=white&logo=openjdk" />
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logoColor=black&logo=javascript" />
 <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=flat&logoColor=white&logo=php" />
 <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-365B8C?style=flat" />
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat&logoColor=white&logo=python" />
@@ -46,6 +47,7 @@
 <img alt="Git" src="https://img.shields.io/badge/Git-F05033?style=flat&logoColor=white&logo=git" />
 <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logoColor=white&logo=githubactions" />
 <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat&logoColor=white&logo=docker" />
+<img alt="Playwright" src="https://img.shields.io/badge/Playwright-2E7D32?style=flat&logoColor=white" />
 <img alt="Linux" src="https://img.shields.io/badge/Linux-222222?style=flat&logoColor=white&logo=linux" />
 <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=flat&logoColor=white&logo=ubuntu" />
 <img alt="VS Code" src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logoColor=white" />
@@ -69,15 +71,21 @@
 
 <h2 align="center">✨ Selected projects</h2>
 
+- 🌱 [**Tiza**](https://github.com/karatekah/tiza) — Teachers can create science games in Spanish, share them by link or QR code and save each game as a single HTML file for offline play. **JavaScript · Node.js · Playwright.**
+
+  [Try Tiza](https://tiza-karatekah.vercel.app) · [Bean life cycle](https://tiza-karatekah.vercel.app/juegos/frijol) · [Gravity challenge](https://tiza-karatekah.vercel.app/juegos/gravedad) · [EN](https://github.com/karatekah/tiza#readme) / [ES](https://github.com/karatekah/tiza/blob/main/docs/es/README.md)
+
+  ![stars](https://img.shields.io/github/stars/karatekah/tiza?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/tiza?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/tiza?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/tiza/commits)
+
 - 🔊 [**SoundHitch**](https://github.com/karatekah/soundhitch) — Windows 11 tray app that routes an app's audio to the output assigned to its display, with numbered display overlays, selected-window tracking, and optional fixed outputs per app. **C# · .NET 10 · Windows Core Audio.**
 
   [Download v1.0.0 for Windows x64](https://github.com/karatekah/soundhitch/releases/tag/v1.0.0) · [Setup guide](https://github.com/karatekah/soundhitch#install-and-run-on-windows) · [Follow a specific window](https://github.com/karatekah/soundhitch#follow-a-specific-window) · [Set a fixed output for an app](https://github.com/karatekah/soundhitch#set-a-fixed-output-for-an-app)
 
   ![stars](https://img.shields.io/github/stars/karatekah/soundhitch?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/soundhitch?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/soundhitch?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/soundhitch/commits)
 
-- 💬 [**Karatty**](https://github.com/karatekah/karatty) — Experimental terminal chat with SSH-key identities, accepted 1:1 conversations, local E2EE and encrypted archives. **Go · Rust · PostgreSQL.**
+- 💬 [**Karatty**](https://github.com/karatekah/karatty) — Experimental terminal chat with SSH-key identities, opt-in 1:1 conversations, end-to-end encryption and encrypted archives. On `main`, each chat keeps its own draft for the session. **Go · Rust · PostgreSQL.**
 
-  [Build and run from source](https://github.com/karatekah/karatty/blob/main/docs/quickstart.md) · [Alpha.1 client packages](https://github.com/karatekah/karatty/releases/tag/v0.1.0-alpha.1) · Docs: [EN](https://github.com/karatekah/karatty#readme) / [ES](https://github.com/karatekah/karatty/blob/main/docs/es/README.md) / [IT](https://github.com/karatekah/karatty/blob/main/docs/it/README.md)
+  [Build and run from source](https://github.com/karatekah/karatty/blob/main/docs/quickstart.md) · [Changes since alpha.1](https://github.com/karatekah/karatty/blob/main/CHANGELOG.md#unreleased) · [Alpha.1 client packages](https://github.com/karatekah/karatty/releases/tag/v0.1.0-alpha.1) · Docs: [EN](https://github.com/karatekah/karatty#readme) / [ES](https://github.com/karatekah/karatty/blob/main/docs/es/README.md) / [IT](https://github.com/karatekah/karatty/blob/main/docs/it/README.md)
 
   ![stars](https://img.shields.io/github/stars/karatekah/karatty?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/karatty?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/karatty?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/karatty/commits)
 
