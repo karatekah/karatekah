@@ -95,9 +95,9 @@
 
 <h2 align="center">✨ Selected projects</h2>
 
-- 🌱 [**Tiza**](https://github.com/karatekah/tiza) — Teachers can create science games in Spanish, share them by link or QR code and save each game as a single HTML file for offline play. **JavaScript · Node.js · Playwright.**
+- 🌱 [**Tiza**](https://github.com/karatekah/tiza) — Teachers can create science games in Spanish, share them by link or QR code and save each game as a single HTML file for offline play. Tiza Engine checks offline play and compares replays across Node.js and Chromium. **JavaScript · Node.js · Playwright.**
 
-  [Try Tiza](https://tiza-karatekah.vercel.app) · [Bean life cycle](https://tiza-karatekah.vercel.app/juegos/frijol) · [Gravity challenge](https://tiza-karatekah.vercel.app/juegos/gravedad) · [EN](https://github.com/karatekah/tiza#readme) / [ES](https://github.com/karatekah/tiza/blob/main/docs/es/README.md)
+  [Public demo](https://tiza-karatekah.vercel.app) · [Tiza Engine v1.0.0-rc.1](https://github.com/karatekah/tiza/releases/tag/v1.0.0-rc.1) · [Bean life cycle](https://tiza-karatekah.vercel.app/juegos/frijol) · [Gravity challenge](https://tiza-karatekah.vercel.app/juegos/gravedad) · [EN](https://github.com/karatekah/tiza#readme) / [ES](https://github.com/karatekah/tiza/blob/main/docs/es/README.md)
 
   ![stars](https://img.shields.io/github/stars/karatekah/tiza?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/tiza?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/tiza?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/tiza/commits)
 
