@@ -55,6 +55,7 @@
 
 <p align="center">
 <img alt=".NET" src="https://img.shields.io/badge/.NET-512BD4?style=flat&logoColor=white&logo=dotnet" />
+<img alt="Electron" src="https://img.shields.io/badge/Electron-2B2E3A?style=flat&logoColor=9FEAF9&logo=electron" />
 <img alt="Node.js" src="https://img.shields.io/badge/Node.js-43853D?style=flat&logoColor=white&logo=nodedotjs" />
 <img alt="Bubble Tea" src="https://img.shields.io/badge/Bubble%20Tea-EC4899?style=flat&logoColor=white" />
 <img alt="React" src="https://img.shields.io/badge/React-149ECA?style=flat&logoColor=white&logo=react" />
@@ -94,6 +95,12 @@
 </p>
 
 <h2 align="center">✨ Selected projects</h2>
+
+- 🎙️ [**SpeechToText**](https://github.com/karatekah/SpeechToText) — Dictate in Spanish on Windows 11, edit the transcript and copy it into any app. Whisper runs locally, so you can dictate offline after setup. **JavaScript · Electron · Whisper Base.**
+
+  [Quick start](https://github.com/karatekah/SpeechToText#quick-start) · [First dictation](https://github.com/karatekah/SpeechToText#first-dictation) · [EN](https://github.com/karatekah/SpeechToText#readme) / [ES](https://github.com/karatekah/SpeechToText/blob/main/docs/es/README.md)
+
+  ![stars](https://img.shields.io/github/stars/karatekah/SpeechToText?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/SpeechToText?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/SpeechToText?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/SpeechToText/commits)
 
 - 🌱 [**Tiza**](https://github.com/karatekah/tiza) — Teachers can create science games in Spanish, share them by link or QR code and save each game as a single HTML file for offline play. Tiza Engine checks offline play and compares replays across Node.js and Chromium. **JavaScript · Node.js · Playwright.**
 
