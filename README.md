@@ -96,9 +96,9 @@
 
 <h2 align="center">✨ Selected projects</h2>
 
-- 🎙️ [**SpeechToText**](https://github.com/karatekah/SpeechToText) — Dictate in Spanish offline on Windows 11. Press `Ctrl + Shift + Space` to record, then press it again to insert text at the cursor in a compatible app. Choose a microphone, change the shortcut or keep SpeechToText in the system tray. **JavaScript · Electron · Whisper Base.**
+- 🎙️ [**SpeechToText**](https://github.com/karatekah/SpeechToText) — Dictate offline on Windows 11 in 99 languages. Choose a language or let Whisper detect it for each recording. Press `Ctrl + Shift + Space` to record, then press it again to insert the transcript at the cursor in a compatible app. **JavaScript · Electron · whisper.cpp.**
 
-  [Set up v0.0.4 from source](https://github.com/karatekah/SpeechToText#quick-start) · [First dictation](https://github.com/karatekah/SpeechToText#first-dictation) · [Settings](https://github.com/karatekah/SpeechToText#settings) · [EN](https://github.com/karatekah/SpeechToText#readme) / [ES](https://github.com/karatekah/SpeechToText/blob/main/docs/es/README.md)
+  [v1.0.0 notes](https://github.com/karatekah/SpeechToText/blob/main/docs/RELEASES.md) · [Run from source](https://github.com/karatekah/SpeechToText#run-from-source) · [First dictation](https://github.com/karatekah/SpeechToText#first-dictation) · [Languages and models](https://github.com/karatekah/SpeechToText#recognition) · [EN](https://github.com/karatekah/SpeechToText#readme) / [ES](https://github.com/karatekah/SpeechToText/blob/main/docs/es/README.md)
 
   ![stars](https://img.shields.io/github/stars/karatekah/SpeechToText?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/SpeechToText?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/SpeechToText?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/SpeechToText/commits)
 
