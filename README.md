@@ -96,11 +96,11 @@
 
 <h2 align="center">✨ Selected projects</h2>
 
-- 🎙️ [**SpeechToText**](https://github.com/karatekah/SpeechToText) — Dictate offline on Windows 11 in 99 languages. Choose a language or let Whisper detect it for each recording. Press `Ctrl + Shift + Space` to record, then press it again to insert the transcript at the cursor in a compatible app. **JavaScript · Electron · whisper.cpp.**
+- 🐦 [**TapBeak**](https://github.com/karatekah/TapBeak) — Type with your voice in Windows 11 apps. Press `Ctrl + Shift + Space` to record and again to insert the transcript at the cursor. The installer includes Whisper Base for offline dictation in 99 languages with automatic language detection. **JavaScript · Electron · whisper.cpp.**
 
-  [v1.0.0 notes](https://github.com/karatekah/SpeechToText/blob/main/docs/RELEASES.md) · [Run from source](https://github.com/karatekah/SpeechToText#run-from-source) · [First dictation](https://github.com/karatekah/SpeechToText#first-dictation) · [Languages and models](https://github.com/karatekah/SpeechToText#recognition) · [EN](https://github.com/karatekah/SpeechToText#readme) / [ES](https://github.com/karatekah/SpeechToText/blob/main/docs/es/README.md)
+  [Download v1.0.0 for Windows x64](https://github.com/karatekah/TapBeak/releases/tag/v1.0.0) · [Install and verify SHA-256](https://github.com/karatekah/TapBeak#install-on-windows-11-x64) · [First dictation](https://github.com/karatekah/TapBeak#first-dictation) · [Languages and models](https://github.com/karatekah/TapBeak#recognition) · [EN](https://github.com/karatekah/TapBeak#readme) / [ES](https://github.com/karatekah/TapBeak/blob/main/docs/es/README.md)
 
-  ![stars](https://img.shields.io/github/stars/karatekah/SpeechToText?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/SpeechToText?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/SpeechToText?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/SpeechToText/commits)
+  ![stars](https://img.shields.io/github/stars/karatekah/TapBeak?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/TapBeak?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/TapBeak?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/TapBeak/commits)
 
 - 🌱 [**Tiza**](https://github.com/karatekah/tiza) — Teachers can create science games in Spanish, share them by link or QR code and save each game as a single HTML file for offline play. Tiza Engine checks offline play and compares replays across Node.js and Chromium. **JavaScript · Node.js · Playwright.**
 
