@@ -96,9 +96,9 @@
 
 <h2 align="center">✨ Selected projects</h2>
 
-- 🐦 [**TapBeak**](https://github.com/karatekah/TapBeak) — Type with your voice in Windows 11 apps. Press `Ctrl + Shift + Space` to record and again to insert the transcript at the cursor. The installer includes Whisper Base for offline dictation in 99 languages with automatic language detection. **JavaScript · Electron · whisper.cpp.**
+- 🐦 [**TapBeak**](https://github.com/karatekah/TapBeak) — Dictate offline in 99 languages and insert text at the cursor in Windows 11 apps. The source version on `main` adds a guided microphone test and a personal dictionary that can turn “tap beak” into “TapBeak”. **JavaScript · Electron · whisper.cpp.**
 
-  [Download v1.0.0 for Windows x64](https://github.com/karatekah/TapBeak/releases/tag/v1.0.0) · [Install and verify SHA-256](https://github.com/karatekah/TapBeak#install-on-windows-11-x64) · [First dictation](https://github.com/karatekah/TapBeak#first-dictation) · [Languages and models](https://github.com/karatekah/TapBeak#recognition) · [EN](https://github.com/karatekah/TapBeak#readme) / [ES](https://github.com/karatekah/TapBeak/blob/main/docs/es/README.md)
+  [Download v1.0.0 for Windows x64](https://github.com/karatekah/TapBeak/releases/tag/v1.0.0) · [Install and verify SHA-256](https://github.com/karatekah/TapBeak/tree/v1.0.0#install-on-windows-11-x64) · [Run v1.0.2 from source](https://github.com/karatekah/TapBeak#run-from-source) · [First dictation](https://github.com/karatekah/TapBeak#first-dictation) · [Personal dictionary](https://github.com/karatekah/TapBeak#personal-dictionary) · [EN](https://github.com/karatekah/TapBeak#readme) / [ES](https://github.com/karatekah/TapBeak/blob/main/docs/es/README.md)
 
   ![stars](https://img.shields.io/github/stars/karatekah/TapBeak?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/TapBeak?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/TapBeak?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/TapBeak/commits)
 
