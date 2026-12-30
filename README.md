@@ -96,9 +96,9 @@
 
 <h2 align="center">✨ Selected projects</h2>
 
-- 🐦 [**TapBeak**](https://github.com/karatekah/TapBeak) — Dictate offline in 99 languages and insert text at the cursor in Windows 11 apps. The source version on `main` adds a guided microphone test and a personal dictionary that can turn “tap beak” into “TapBeak”. **JavaScript · Electron · whisper.cpp.**
+- 🐦 [**TapBeak**](https://github.com/karatekah/TapBeak) — Dictate offline in 99 languages and insert text at the cursor in Windows 11 apps. On `main`, you can save and search dictations locally, reuse writing styles and enable Vulkan GPU acceleration with automatic CPU fallback. **JavaScript · Electron · whisper.cpp.**
 
-  [Download v1.0.0 for Windows x64](https://github.com/karatekah/TapBeak/releases/tag/v1.0.0) · [Install and verify SHA-256](https://github.com/karatekah/TapBeak/tree/v1.0.0#install-on-windows-11-x64) · [Run v1.0.2 from source](https://github.com/karatekah/TapBeak#run-from-source) · [First dictation](https://github.com/karatekah/TapBeak#first-dictation) · [Personal dictionary](https://github.com/karatekah/TapBeak#personal-dictionary) · [EN](https://github.com/karatekah/TapBeak#readme) / [ES](https://github.com/karatekah/TapBeak/blob/main/docs/es/README.md)
+  [Download v1.0.0 for Windows x64](https://github.com/karatekah/TapBeak/releases/tag/v1.0.0) · [Install and verify SHA-256](https://github.com/karatekah/TapBeak/tree/v1.0.0#install-on-windows-11-x64) · [Run v1.0.5 from source](https://github.com/karatekah/TapBeak#run-from-source) · [Local history](https://github.com/karatekah/TapBeak#local-history) · [Writing modes](https://github.com/karatekah/TapBeak#writing-modes) · [GPU acceleration](https://github.com/karatekah/TapBeak#gpu-acceleration) · [EN](https://github.com/karatekah/TapBeak/blob/main/README.md) / [ES](https://github.com/karatekah/TapBeak/blob/main/docs/es/README.md)
 
   ![stars](https://img.shields.io/github/stars/karatekah/TapBeak?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/TapBeak?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/TapBeak?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/TapBeak/commits)
 
@@ -108,9 +108,9 @@
 
   ![stars](https://img.shields.io/github/stars/karatekah/tiza?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/tiza?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/tiza?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/tiza/commits)
 
-- 🔊 [**SoundHitch**](https://github.com/karatekah/soundhitch) — Windows 11 tray app that routes an app's audio to the output assigned to its display, with numbered display overlays, selected-window tracking, and optional fixed outputs per app. **C# · .NET 10 · Windows Core Audio.**
+- 🔊 [**SoundHitch**](https://github.com/karatekah/soundhitch) — Route audio by display on Windows 11. From Overview, choose a fixed output for an app, follow a specific window or switch back to automatic routing. Inspect live audio sessions to see which device each app uses. **C# · .NET 10 · Windows Core Audio.**
 
-  [Download v1.0.0 for Windows x64](https://github.com/karatekah/soundhitch/releases/tag/v1.0.0) · [Setup guide](https://github.com/karatekah/soundhitch#install-and-run-on-windows) · [Follow a specific window](https://github.com/karatekah/soundhitch#follow-a-specific-window) · [Set a fixed output for an app](https://github.com/karatekah/soundhitch#set-a-fixed-output-for-an-app)
+  [Download v1.0.3 for Windows x64](https://github.com/karatekah/soundhitch/releases/tag/v1.0.3) · [Setup guide](https://github.com/karatekah/soundhitch#install-and-run-on-windows) · [Quick routing](https://github.com/karatekah/soundhitch#quick-routing-in-v103) · [Monitor audio sessions](https://github.com/karatekah/soundhitch#monitor-audio-sessions)
 
   ![stars](https://img.shields.io/github/stars/karatekah/soundhitch?style=flat-square&label=stars&color=d6b36d) ![watching](https://img.shields.io/github/watchers/karatekah/soundhitch?style=flat-square&label=watching&color=bd3c4c) [![last commit](https://img.shields.io/github/last-commit/karatekah/soundhitch?style=flat-square&label=last%20commit&color=697a99)](https://github.com/karatekah/soundhitch/commits)
 
